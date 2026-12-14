@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": ".nojekyll",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "assets/index-B0JiWK5E.css",
+      "sha256": "7cbea75e8c768e19524904548b5e10221cefab922e045757e1f04e95b769a326"
+    },
+    {
+      "path": "assets/index-BeTEOWb0.js",
+      "sha256": "f95e8fa92db4b23f6f3f8841316f4673031b2c5c7fca71ce009050eb4b7ef5ec"
+    },
+    {
+      "path": "ATTRIBUTION.txt",
+      "sha256": "575e0670a8f606c687848a09e58eb431b0daaf196d13bfd8127a3ff361528617"
+    },
+    {
+      "path": "favicon.svg",
+      "sha256": "d878c473f0275f7ed183d9abe381e11d6b324622459b61b9d97a63220e6b5573"
+    },
+    {
+      "path": "index.html",
+      "sha256": "abe2d56834c33c8619bf6103370f9d88756369f8495dc535bc59f5ee155258e1"
+    },
+    {
+      "path": "reference-data.json",
+      "sha256": "ad66956b416af4f2c068f831c5b0833fea7589e19f3537ffd4a7e548622e2420"
+    },
+    {
+      "path": "rules-schema.json",
+      "sha256": "f6ebb7d182b696d0137090c6e8284b91cdb470f6711109bd51bc7eeedfacf09a"
+    },
+    {
+      "path": "version.json",
+      "sha256": "8a1135f435c6e734d459d1740fa899284204f5087ef21d5c90b568a35802aa8e"
+    }
+  ]
+}
