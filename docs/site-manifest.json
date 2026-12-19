@@ -6,36 +6,16 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "path": "assets/index-C4cXxr8p.js",
-      "sha256": "568fedd3188fde4f72e8db97143f6eea4e4fb5088c3109f5773ed253c62eaa1e"
-    },
-    {
-      "path": "assets/index-C4KhiNQV.css",
-      "sha256": "927165a9e65f96c6b10f306dba5dc6d7afe0dab250496f645205c044b5bef983"
-    },
-    {
-      "path": "ATTRIBUTION.txt",
-      "sha256": "575e0670a8f606c687848a09e58eb431b0daaf196d13bfd8127a3ff361528617"
-    },
-    {
-      "path": "favicon.svg",
-      "sha256": "d878c473f0275f7ed183d9abe381e11d6b324622459b61b9d97a63220e6b5573"
-    },
-    {
       "path": "index.html",
-      "sha256": "93129951deed8ef7cf67977f5e8ee8a5521d4d884e5e8817c6822a9f834ae12d"
-    },
-    {
-      "path": "reference-data.json",
-      "sha256": "521a59a4ac21196ba8f98f0293c2272c1447c5745894542bca10012efc137846"
+      "sha256": "a214735b9e8322724922e288e2e897088eaafdc3c548e845d298988ae56cc26c"
     },
     {
       "path": "rules-schema.json",
-      "sha256": "1a4d516c1f2397763e99ee9cf7a579a4083ed23a33a4d2d11744a203163a62ba"
+      "sha256": "0e684afbb7e537a4219250d57d5b30a48e99d8691211017f9e4fe252e20c1558"
     },
     {
       "path": "version.json",
-      "sha256": "906697753b112c694e8fc2748682f6ed7a71e4c512ec9947d9f73d02c1cc2b05"
+      "sha256": "6d2b69e4b2090acaaa36712c4c09ea43d280687413481190f1dbb2e845916ce4"
     }
   ]
 }

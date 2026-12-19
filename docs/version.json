@@ -1,13 +1,9 @@
 {
-  "sourceCommit": "5d48ff95ea2456c9148a482ee19a8fca74a629b6",
-  "websiteVersion": "1.4.0",
-  "rulesSchemaVersion": 5,
+  "sourceCommit": "dac877269a8dbd2bfbcdf63cbd37f98a80039938",
+  "websiteVersion": "2.0.0",
+  "rulesSchemaVersion": 7,
   "supportedRulesSchemaVersions": [
-    1,
-    2,
-    3,
-    4,
-    5
+    7
   ],
   "reference": {
     "schemaVersion": 1,
