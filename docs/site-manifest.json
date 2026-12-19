@@ -27,7 +27,7 @@
     },
     {
       "path": "reference-data.json",
-      "sha256": "9e0e095c8eaf52387e7728c35f4ae9e7bdd6fb65b330a33b27e83917f8baa459"
+      "sha256": "521a59a4ac21196ba8f98f0293c2272c1447c5745894542bca10012efc137846"
     },
     {
       "path": "rules-schema.json",
@@ -35,7 +35,7 @@
     },
     {
       "path": "version.json",
-      "sha256": "11ddbb9cae40233031f1362b8bbf76b7a911a538d503460186bb8e33dfa18437"
+      "sha256": "906697753b112c694e8fc2748682f6ed7a71e4c512ec9947d9f73d02c1cc2b05"
     }
   ]
 }
